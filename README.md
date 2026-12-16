@@ -1,6 +1,6 @@
-# Line Design Tests
+# Subdomain tests
 
-Playwright end-to-end tests for [design.lineuptech.com](https://design.lineuptech.com/).
+Playwright end-to-end tests for design.lineuptech.com
 
 ## Setup
 
